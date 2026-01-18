@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Website" />
+    <title>Mayur Bhosale| Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Mayur</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <img src="images/mayur.jpg" alt="Photo of Mayur Bhosale" class="profile-img">
+
+                <div class="hero-text">
+                    <h1>Hello, I'm Mayur 👋</h1>
+                    <p>
+                        Full Stack Developer | Frontend Developer | Backend Developer
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am a B.Tech student at VIT Bhopal with a strong interest in web development,
+                analytics, and building real-world software solutions. I enjoy creating
+                responsive and user-friendly web applications using modern technologies.
+                <br /><br />
+                I have hands-on experience with HTML, CSS, JavaScript, SQL, and Node.js, and I am
+                currently learning React to strengthen my frontend skills. Through academic and
+                personal projects like CopConnect, I have gained practical exposure to API
+                integration, backend logic, and debugging real-world application issues.
+                <br /><br />
+                I am motivated to continuously learn new technologies and apply my skills to
+                solve meaningful problems.
+            </p>
+
+
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>HTML5, CSS3, Javascript</li>
+                <li>SQL, Java</li>
+                <li>Node.js</li>
+                <li>React</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>CopConnect</h3>
+                    <p>
+                        I have hands-on experience working on real-world projects such as <strong>CopConnect</strong>,
+                        an online platform designed to help police officers register cases digitally and
+                        manage data efficiently. Through this project, I gained practical exposure to
+                        API integration, backend logic, and debugging real application issues.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>Portfolio website</h3>
+                    <p>
+                        Designed and developed a fully responsive personal portfolio website using
+                        HTML5, CSS3, and JavaScript. Implemented semantic markup, mobile-first
+                        design, interactive navigation, and basic form validation to ensure
+                        accessibility and cross-browser compatibility.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm" novalidate>
+                <label>
+                    Name
+                    <input type="text" id="name" required />
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" id="email" required />
+                </label>
+
+                <label>
+                    Message
+                    <textarea id="message" required></textarea>
+                </label>
+
+
+                <button type="submit">Send Message</button>
+                <p class="form-msg" id="formMsg"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Mayur Bhosale. All rights reserved.</p>
+    </footer>
+
+    <script src="js/navigation.js"></script>
+</body>
+
+</html>
